@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+sdkconfig
+sdkconfig.old
+
+# Credentials / secrets
+main/secrets.h
+main/credentials.h
+*.pem
+*.key
+*.crt
+*.der
+secure_boot_signing_key.pem
+flash_encryption_key.bin
+.env
+
+# Structured data backing the generated docs/*.md files - not needed by readers
+docs/.data/
+
+# Local project state (not part of the deliverable)
+.embedded-mastery/
+
+# KiCad backups
+hardware/**/*-backups/
+hardware/**/_autosave-*
