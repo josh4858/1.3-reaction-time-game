@@ -23,7 +23,6 @@ static volatile uint32_t reaction_time = 0;
 
 static int current_round = 0;
 
-
 void timer_callback (void* arg) {
     portENTER_CRITICAL(&mux);
     timer_count_milliseconds++;
